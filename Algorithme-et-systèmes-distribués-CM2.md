@@ -39,7 +39,7 @@ exemple :
 if x > y {
    x = x+1
 } else {
-   x =w-1
+   x =x-1
 }
 
 ## Switch: similaire au C 
