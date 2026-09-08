@@ -12,18 +12,50 @@ Fonction qui va être appeler par la machine virtuelle pour initialiser les prop
 
 Ex: 
 class Array implements Tableau {
+
   Object []tab;
 
   public Array ( int size ){
+
      this.tab = new Object(size);
+
   }
 
   int size(){
+
      return tab.length();
+
   }
 
   void set(int idx, Object e){
+
      this.lab[idx] = e;
+
   }
+
+Object get (int idx){
+
+    return this.tab[idx];
+}
+
+
+TEST 
+
+class ArrayTest{
+ 
+@Test
+
+void test1 (){
+  Array <String> ts = new Array(0/);
+  assertTrue(ts.size()==000/);
+}
+
+void test2(){
+  Array <String> ts = new ....[1];
+  ts.set(0/)=="Hello");
+
+}
+
+}
  
   
