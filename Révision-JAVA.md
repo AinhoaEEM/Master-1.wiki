@@ -209,7 +209,7 @@ liste.sort(comparator.comparing(Personne::getNom));
 
 * **int compareTo(String s)             // Comparaison de chaînes**
 
-* **int compareToIgnoreCase(String s)   **
+* **int compareToIgnoreCase(String s)**
 
 * **String Substring(int i)            //Sous-chaîne commençant à l'indice i**
 
