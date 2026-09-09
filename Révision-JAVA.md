@@ -2,7 +2,7 @@
 
 Un attribut est par défaut private, il n'est accessible que depuis l'intérieur de la classe : principe encapsulation
 
-This s'utilise quand le paramètre  porte le même nom que l'attribut et ^pour appeler une méthode ou un attribut depuis l'intérieur de la classe.
+This s'utilise quand le paramètre  porte le même nom que l'attribut et pour appeler une méthode ou un attribut depuis l'intérieur de la classe.
 
 @Override => redéfinition d'une méthode.
 
@@ -250,29 +250,26 @@ L'API standard de java contient de nombreuses classes et interfaces organisées 
 
 ***
 Package                  Usage     
-
 ***
- 
-java.lang                 éléments fondamentaux du langage ( importés automatiquement)
-
+java.lang  :               éléments fondamentaux du langage ( importés automatiquement)
 ***
-java.io                   gestion des entrées et sorties et en particulier de /et vers des fichiers
+java.io      :             gestion des entrées et sorties et en particulier de /et vers des fichiers
 ***
-java.util                 structures et fonctions utilitaires, dont les collections
+java.util     :            structures et fonctions utilitaires, dont les collections
 ***
-java.nio                  Compléments de gestion des entrées/sorties
+java.nio    :              Compléments de gestion des entrées/sorties
 ***
-java.math                 objets et fonctions mathématiques complémentaires
+java.math     :            objets et fonctions mathématiques complémentaires
 ***
-java.net                  gestion des connexions réseau
+java.net     :             gestion des connexions réseau
 ***
-java.text                 fonctions d'analyse syntaxiques( parsing)
+java.text   :              fonctions d'analyse syntaxiques( parsing)
 ***
-java.time                 Gestion du temps, des durées et des dates
+java.time   :              Gestion du temps, des durées et des dates
 ***
-java.applet               Création d'applications légères typiquement destinées aux clients web
+java.applet :              Création d'applications légères typiquement destinées aux clients web
 ***
-java.beans                Gestion des javaBeans(Composants java reutilisables)
+java.beans  :              Gestion des javaBeans(Composants java reutilisables)
 ***
 
 
