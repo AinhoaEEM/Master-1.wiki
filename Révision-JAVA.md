@@ -203,7 +203,7 @@ liste.sort(comparator.comparing(Personne::getNom));
 
 * **char charAt(int i)                  //caractère d'indice i**
 
-* **char [] toCharArray()               //transformation en tableau **
+* **char [] toCharArray()               //transformation en tableau**
 
 * **boolean equalsIgnoreCase(String s) // test d'égalité indépendamment de la cast**
 
