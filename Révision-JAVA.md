@@ -48,4 +48,22 @@ public class Boite<T> {
 
 ## Les principales collections
 
-* List - ordonnées, doublons autorisés
+###  List - ordonnées, doublons autorisés
+* ArrayList : accès rapide, par index 
+> insertion/suppression lente au milieu , faut décaler tous les éléments suivants
+> Basé sur un tableau interne ( redimensionné automatiquement)
+> Beaucoup de lecture /accès par index
+
+
+* LinkedList : Insertion/suppression rapide, accès par index plus lent
+
+Exemple : 
+
+List<String> noms = new ArrayList<>();
+noms.add("Ainhoa");
+noms.add("Marie");
+noms.get(0);
+noms.rendre("Marie");
+
+
+
