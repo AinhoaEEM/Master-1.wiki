@@ -125,7 +125,7 @@ for _,e := range tab { // on a pas besoin de l'itérateur
 
 mot clé **chan** et indication du type des messages 
 
-Déclaration :  **var can1 chan int **
+Déclaration :  **var can1 chan int**
 Allocation mémoire:   **can1 = make (chan int)**
 
 
