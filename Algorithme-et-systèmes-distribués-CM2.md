@@ -1,7 +1,9 @@
 # Variable et affectation
 
 Toutes les variables sont typées 
+
 Il n'y a pas de ; à la fin d'une ligne de code , il faut juste aller à la ligne
+
 Exemple de définition de constante:
 const search int = 1
 const Pi float32= 3.14
