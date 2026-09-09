@@ -185,7 +185,7 @@ ages.getOrDefault("Tom",0); //0 si absent
 for( MapEntry <String, Integer> entry: ages.entrySet()) {
    System.out.println(entry.getkey() + "->" +entry.getvalue());
 
-*Tri et comparaison
+* Tri et comparaison
 
 List <Personne> liste = new ArrayList <>();
 
@@ -199,35 +199,81 @@ liste.sort(comparator.comparing(Personne::getNom));
 
 # Fonctions de manipulations String
 
-* **int length()                         // taille de la chaîne**
+`* **int length()                         // taille de la chaîne**`
 
-* **char charAt(int i)                  //caractère d'indice i**
+`* **char charAt(int i)                  //caractère d'indice i**`
 
-* **char [] toCharArray()               //transformation en tableau**
+`* **char [] toCharArray()               //transformation en tableau**`
 
-* **boolean equalsIgnoreCase(String s) // test d'égalité indépendamment de la cast**
+`* **boolean equalsIgnoreCase(String s) // test d'égalité indépendamment de la cast**`
 
-* **int compareTo(String s)             // Comparaison de chaînes**
+`* **int compareTo(String s)             // Comparaison de chaînes**`
 
-* **int compareToIgnoreCase(String s)**
+`* **int compareToIgnoreCase(String s)**`
 
-* **String Substring(int i)            //Sous-chaîne commençant à l'indice i**
+`* **String Substring(int i)            //Sous-chaîne commençant à l'indice i**`
 
-* **String substring( int i, int j)    // sous-chaîne demanrrant de l'indice i inclus à j exclus**
+`* **String substring( int i, int j)    // sous-chaîne demanrrant de l'indice i inclus à j exclus**`
 
-* **boolean startwith(String prefix)   // test d'existence d'un préfixe**
+`* **boolean startwith(String prefix)   // test d'existence d'un préfixe**`
 
-* **boolean endswith(String suffix)**
+`* **boolean endswith(String suffix)**`
 
-* **String toLowerCase();**
+`* **String toLowerCase();**`
 
-* **String toUpperCase()**
+`* **String toUpperCase()**`
 
-* **String replace(char c1, char c2)**
+`* **String replace(char c1, char c2)**`
 
-* **String replaceAll(String e, String r)**
+`* **String replaceAll(String e, String r)**`
 
-* **static String valueOf(boolean b)**
+`* **static String valueOf(boolean b)**`
+
+`* **static void arrayCopy(Object s, int i, Object d, int j, int l)**`
+
+`* **static int[] copyOf(int[] t, int newlength)**`
+
+`* **static int[] copyOfRange(int[] t, int i, int j)**`
+
+`* **static boolean equals(int[]a1, int[]a2)**`
+
+`* **static String toString(int[] a)**`
+
+
+
+La boucle foreach permet de faire un parcours par lecture du tableau
+
+# Structure de l'API
+
+L'API standard de java contient de nombreuses classes et interfaces organisées en package.
+
+
+***
+Package                  Usage     
+
+***
+ 
+java.lang                 éléments fondamentaux du langage ( importés automatiquement)
+
+***
+java.io                   gestion des entrées et sorties et en particulier de /et vers des fichiers
+***
+java.util                 structures et fonctions utilitaires, dont les collections
+***
+java.nio                  Compléments de gestion des entrées/sorties
+***
+java.math                 objets et fonctions mathématiques complémentaires
+***
+java.net                  gestion des connexions réseau
+***
+java.text                 fonctions d'analyse syntaxiques( parsing)
+***
+java.time                 Gestion du temps, des durées et des dates
+***
+java.applet               Création d'applications légères typiquement destinées aux clients web
+***
+java.beans                Gestion des javaBeans(Composants java reutilisables)
+***
 
 
 
