@@ -49,13 +49,107 @@ public class Boite<T> {
 ## Les principales collections
 
 ###  List - ordonnées, doublons autorisés
+
+
 * ArrayList : accès rapide, par index 
+
 > insertion/suppression lente au milieu , faut décaler tous les éléments suivants
+
 > Basé sur un tableau interne ( redimensionné automatiquement)
+
 > Beaucoup de lecture /accès par index
 
+**//ajout**
 
-* LinkedList : Insertion/suppression rapide, accès par index plus lent
+arrayList.add();
+
+arrayList.add(0,"P");
+
+**//Accès rapide **
+
+String val = arrayList.get(1); // accès directe par index
+
+**//Modification**
+
+arrayList.set(1,"a"); //remplacer l'élément à l'index 1
+
+**//Suppression**
+
+arrayList.remove(0); //par index( décale tout)
+
+arrayList.remove("c"); //par valeur(recherche +décalage)
+
+**//Recherche**
+
+int index = arrayList.indexOf("La"); 
+
+boolean contient = arrayList.contains("Java");
+
+
+**//Taille et parcours **
+
+System.out.println(arrayList.size());
+
+for( String s : arrayList){
+
+   System.out.println(s);
+
+}
+
+
+
+
+
+
+* LinkedList 
+
+>  Insertion/suppression rapide via un Itérator par exemple, sinon 
+> accès par index plus lent, il faut parcourir depuis le début ou la fin  jusqu’à l'index trouvé
+> Basé sur une liste doublement chaînée (chaque élément pointe vers le précédent et le suivant)
+
+**// Ajout **
+
+linkedList.addFirst("a");
+
+Linked.addLast("a");
+
+linkedList.add("c");
+
+**//Accès aux extrémités**
+
+String premier = linkedList.getFirst();
+
+String dernier = linkedList.getLast();
+
+**//Suppression aux extrémités**
+
+linkedList.removeFirst();
+
+linkedList.removeLast();
+
+**//Accès par index**
+
+String val = linkedList.get(1);
+
+**//Utilisation comme pile ( Stack)**
+
+linkedList <Integer> pile = new linkedList <>();
+
+pile.push(1); // équivalent de addFirst
+
+pile.push(2);
+
+int sommet = pile.pop(); //équivalent à removeFist (LIFO)
+
+
+**//Utilisation comme file (Queue)**
+
+linkedList <Integer> file = new linkedList <>();
+
+file.offer(); //ajoute en queue
+
+int premierFile = file.poll(); //retire en tête(FIFO)
+
 
 Exemple : 
 
@@ -64,6 +158,77 @@ noms.add("Ainhoa");
 noms.add("Marie");
 noms.get(0);
 noms.rendre("Marie");
+
+
+* Set -pas de doublons
+
+Set <String> villes = new HashSet <>();
+
+villes.add("Brest");
+
+>HashSet : pas d'ordre garanti
+
+>TreeSet : Trié automatiquement
+
+>LinkedHashSet : garde l'ordre d'insertion
+
+* Map - paires clé/valeur 
+
+Map <String, Integer> ages = new HashMap<>();
+
+ages.put("Ainhoa",21);
+
+ages.get("Ainhoa");
+
+ages.getOrDefault("Tom",0); //0 si absent
+
+for( MapEntry <String, Integer> entry: ages.entrySet()) {
+   System.out.println(entry.getkey() + "->" +entry.getvalue());
+
+*Tri et comparaison
+
+List <Personne> liste = new ArrayList <>();
+
+//Tri avec comparator(lambda)
+
+liste.sort((p1,p2) -> p1.getAge() -p2..getAge());
+
+//Ou via Comparator.comparing
+
+liste.sort(comparator.comparing(Personne::getNom));
+
+# Fonctions de manipulations String
+
+* int length()                         // taille de la chaîne
+
+* char charAt(int i)                  //caractère d'indice i
+
+*char [] toCharArray()               //transformation en tableau 
+
+* boolean equalsIgnoreCase(String s) // test d'égalité indépendamment de la cast
+
+*int compareTo(String s)             // Comparaison de chaînes
+
+*int compareToIgnoreCase(String s)   
+
+*String Substring(int i)            //Sous-chaîne commençant à l'indice i
+
+*String substring( int i, int j)    // sous-chaîne demanrrant de l'indice i inclus à j exclus
+
+*boolean startwith(String prefix)   // test d'existence d'un préfixe
+
+*boolean endswith(String suffix)
+
+*String toLowerCase();
+
+*String toUpperCase()
+
+*String replace(char c1, char c2)
+
+*String replaceAll(String e, String r)
+
+*static String valueOf(boolean b)
+
 
 
 
