@@ -201,33 +201,33 @@ liste.sort(comparator.comparing(Personne::getNom));
 
 * **int length()                         // taille de la chaîne**
 
-*** char charAt(int i)                  //caractère d'indice i**
+* ** char charAt(int i)                  //caractère d'indice i**
 
-*** char [] toCharArray()               //transformation en tableau **
+* ** char [] toCharArray()               //transformation en tableau **
 
-*** boolean equalsIgnoreCase(String s) // test d'égalité indépendamment de la cast**
+* ** boolean equalsIgnoreCase(String s) // test d'égalité indépendamment de la cast**
 
-*** int compareTo(String s)             // Comparaison de chaînes**
+* ** int compareTo(String s)             // Comparaison de chaînes**
 
-*** int compareToIgnoreCase(String s)   **
+* ** int compareToIgnoreCase(String s)   **
 
-*** String Substring(int i)            //Sous-chaîne commençant à l'indice i**
+* ** String Substring(int i)            //Sous-chaîne commençant à l'indice i**
 
-*** String substring( int i, int j)    // sous-chaîne demanrrant de l'indice i inclus à j exclus**
+* ** String substring( int i, int j)    // sous-chaîne demanrrant de l'indice i inclus à j exclus**
 
-*** boolean startwith(String prefix)   // test d'existence d'un préfixe**
+* ** boolean startwith(String prefix)   // test d'existence d'un préfixe**
 
-*** boolean endswith(String suffix)**
+* ** boolean endswith(String suffix)**
 
-*** String toLowerCase();**
+* ** String toLowerCase();**
 
-*** String toUpperCase()**
+* ** String toUpperCase()**
 
-*** String replace(char c1, char c2)**
+* ** String replace(char c1, char c2)**
 
-*** String replaceAll(String e, String r)**
+* ** String replaceAll(String e, String r)**
 
-*** static String valueOf(boolean b)**
+* ** static String valueOf(boolean b)**
 
 
 
