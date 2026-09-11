@@ -160,13 +160,13 @@ public boolean add (E e) {
 
 }
 
-class DynArray implements Lis < E > {
+class DynArray implements List < E > {
 
   E tab [];
 
   int s ;
 
-  void chechcapacity ( int newCapa){
+  void checkcapacity ( int newCapa){
 
      if ( thiscapacity() >= newCapa) return ;
 
