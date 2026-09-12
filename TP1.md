@@ -66,6 +66,7 @@ Impossible de créer new E[s] directement , il faut faire (E[]) new Object[s]( c
 
 * Que fait containsSubStartingAt : Elle répond à la question est ce que le sous tableau sub apparait dans this, à partir de l'index start 
 
+
 `public Boolean containsSubStartingAt(Array<E> sub, int start) {`
 
     `if (start < 0 || start >= this.size())`
@@ -136,18 +137,18 @@ Impossible de créer new E[s] directement , il faut faire (E[]) new Object[s]( c
 
 exemple : 
 
-@Test
-public void testNomDeLaMethodeNumero() {
-    // 1. Arrange : préparer les données d'entrée
-    Character [] tab = {'A', 'B', 'C'};
-    Array<Character> t = new Array<Character>(tab);
+`@Test`
+`public void testNomDeLaMethodeNumero() {`
+    `// 1. Arrange : préparer les données d'entrée`
+    `Character [] tab = {'A', 'B', 'C'};`
+    `Array<Character> t = new Array<Character>(tab);`
 
-    // 2. Act : appeler la méthode qu'on teste
-    Array<Character> resultat = t.copyFromTo(1, 2);
+    `// 2. Act : appeler la méthode qu'on teste`
+    `Array<Character> resultat = t.copyFromTo(1, 2);`
 
-    // 3. Assert : vérifier le résultat
-    assertTrue(resultat.toString().equals("BC"));
-}
+    `// 3. Assert : vérifier le résultat`
+    `assertTrue(resultat.toString().equals("BC"));`
+`}`
 
 2. Choisir le bon type d'assertion selon ce qu'on vérifie
 
