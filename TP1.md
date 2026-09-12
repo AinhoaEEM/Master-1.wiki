@@ -90,12 +90,14 @@ Impossible de créer new E[s] directement , il faut faire (E[]) new Object[s]( c
 * containsSub cherche sub n'importe où dans this , en démarrant à 0
 
 `public Boolean containsSub(Array<E> sub) {`
+
     `return containsSubStartingAt(sub, 0);`
 `}`
 
 * trim enlèves les null en début et en fin de tableau( pas ceux au milieu)
 
 `public Array<E> trim() {`
+
     `int start = 0;`
     `while (start < this.size() && (this.get(start)) == null) start++;`
     `if (start == this.size()) return new Array<E>(0);`
@@ -106,17 +108,19 @@ Impossible de créer new E[s] directement , il faut faire (E[]) new Object[s]( c
 
 * copyFromTo copie la tranche [start;stop] 
 
-`public Array<E> copyFromTo(int start, int stop) {`
-    `if (start < 0 || start >= this.size()) throw new ArrayIndexOutOfBoundsException(start);`
-    `if (stop < 0 || stop >= this.size()) throw new ArrayIndexOutOfBoundsException(stop);`
-    `Array<E> result = new Array<E>(stop - start + 1);`
-    `for (int i = 0; i < result.size(); i++) result.set(i, this.get(i+start));`
-    `return result;`
-`}`
+``public Array<E> copyFromTo(int start, int stop) {``
+
+    ``if (start < 0 || start >= this.size()) throw new ArrayIndexOutOfBoundsException(start);``
+    ``if (stop < 0 || stop >= this.size()) throw new ArrayIndexOutOfBoundsException(stop);``
+    ``Array<E> result = new Array<E>(stop - start + 1);``
+    ``for (int i = 0; i < result.size(); i++) result.set(i, this.get(i+start));``
+    ``return result;``
+``}``
 
 * copyWithout retourne une copie de this sans éléments égaux à elem 
 
 `public Array<E> copyWithout(E elem) {`
+
     `int rsize = 0;`
     `for (E e : t)`
         `if (!((e == elem) || (e.equals(elem)))) rsize++;`
@@ -139,6 +143,7 @@ exemple :
 
 `@Test`
 `public void testNomDeLaMethodeNumero() {`
+
     `// 1. Arrange : préparer les données d'entrée`
     `Character [] tab = {'A', 'B', 'C'};`
     `Array<Character> t = new Array<Character>(tab);`
