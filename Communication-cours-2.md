@@ -36,6 +36,11 @@ Les causes de l'emergence de la bio informatique  ?
 Évolution lié au développement de la bio informatique
 
 
-Causes   :  
+Sites  :  
 * https://www.citemondiale.com/bio-informatique-lanalyse-des-donnees-de-sante/
-* https://fr.scienceaq.com/Biology/1001381230.html
+* 
+https://fr.scienceaq.com/Biology/1001381230.html
+
+
+Introduction : 
+
