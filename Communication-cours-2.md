@@ -29,6 +29,12 @@ Les 8 questions à se poser pour faire sa rédaction  :
 * Quoi,qui, Où, Quand, Pourquoi, Comment,Combien,Conséquences
 
 
-Bio-infomr
+La bioinformatique   :  Traite les données dans les domaines des sciences du vivant. en,  renvoyant la modélisation
+ https://liora.io/bioinformatique-tout-savoir
 
- 
+Les causes de l'emergence de la bio informatique  ? 
+Évolution lié au développement de la bio informatique
+
+
+Causes   :  
+* https://www.citemondiale.com/bio-informatique-lanalyse-des-donnees-de-sante/
