@@ -1,106 +1,106 @@
-void test1 () {
+`void test1 () {`
 
-Array < String > ts = new Array < String >(5) ;
+`Array < String > ts = new Array < String >(5) ;`
 
-ts.set( 0/,"Hello") ; // équivalent de new String ("Hello")
+`ts.set( 0/,"Hello") ; // équivalent de new String ("Hello")`
  
-assertTrue(ts.get(0/) == "Hello") ;
+`assertTrue(ts.get(0/) == "Hello") ;`
 
-} // ça ne fonctionne pas 
+`} `// ça ne fonctionne pas 
 
 == : opérateur d'identité, testant les références 
 
 **Test valide :**
  
- void teste1 () {
+ `void test1 () {`
 
-Array < String > ts = new Array < String > (5);
+`Array < String > ts = new Array < String > (5);`
 
-String s = "Hello";
+`String s = "Hello";`
 
-ts.set(0/,s);
+`ts.set(0/,s);`
 
-assertTrue(ts.get(0/) == s);
+`assertTrue(ts.get(0/) == s);`
 
-} // Là ça fonctionne 
+`} `// Là ça fonctionne 
 
 IndexOf : permet de retrouver la position de stockage d'un objet
 
 
-int indexOf (E e) {
+`int indexOf (E e) {`
   
-  for( int idx = 0; idx < this.size (); idx++){
+  `for( int idx = 0; idx < this.size (); idx++){`
 
-        if ( this.get(idx).equals(e) ) return idx;
+        `if ( this.get(idx).equals(e) ) return idx;`
 
-  }
+  `}`
   
-  return -1 ;
+  `return -1 ;`
 
-}
+`}`
 
 
 
 ON N'UTILISE PAS == POUR FAIRE DES COMPARAISONS, ON UTILISE EQUALS !!
 
-class counter {
+`class counter {`
  
-  int e ; 
+  `int e ; `
 
-  public Counter () { cv= 0; }
+  `public Counter () { cv= 0; }`
 
-  void inc () {
+  `void inc () {`
 
-     c ++ ;
-  }
+     `c ++ ;`
+  `}`
   
-  void dec () {
+  `void dec () {`
 
-    c++;
-  }
+    `c++;`
+  `}`
 
-  int get () { return c ; }
-
-
-void test Counter () {
-  Counter c  = new Counter ();
-
-  Array < Counter > tc = new Array <>(2);
-
-  tc.set(0,c);
-
-  asserTrue(tc.get(0).equals (c));
-
-  }
+  `int get () { return c ; }`
 
 
-void testCounter2 {
+`void test Counter () {`
+  `Counter c  = new Counter ();`
 
-  Array < Counter > tc = new Array <>(2);
+  `Array < Counter > tc = new Array <>(2);`
 
-  tc.set(0,new Counter ());
+  `tc.set(0,c);`
+
+  `asserTrue(tc.get(0).equals (c));`
+
+  `}`
+
+
+`void testCounter2 {`
+
+  `Array < Counter > tc = new Array <>(2);`
+
+  `tc.set(0,new Counter ());`
   
-  tc.get(0).inc();
+  `tc.get(0).inc();`
   
-  assertTrue(tc.get(0).get() ;
+  `assertTrue(tc.get(0).get() ;`
 
-  Counter c2 = new Counter ();
+  `Counter c2 = new Counter ();`
 
-  c2.inc();
+  `c2.inc();`
 
-  asserTrue(tc.indexOf(c));
+  `asserTrue(tc.indexOf(c));`
 
 
-class Counter  {
+`class Counter  {`
 
- bool equals (object o) {
+ `bool equals (object o) {`
    
-   if( 0 == null ) return false ;
+   `if( 0 == null ) return false ;`
 
 
-   if( !(0 instanceof Counter)) 
+   `if( !(0 instanceof Counter)) `
 
-      return false ;
+      `return false ;`
 
 
    Counter  other = ( Counter ) o;
