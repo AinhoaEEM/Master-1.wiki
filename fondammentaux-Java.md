@@ -42,7 +42,19 @@ le processu d'exécution passe par 3 composants principaux  qui travaillent ense
 Contient le compilateur java, les outils pour créer des programmes, inclut le JRE
 
 2. JRE 
-Contient les bibliothèques,, la JVM, nécessaire pour exécuter les programmes 
+Contient les bibliothèques, la JVM, nécessaire pour exécuter les programmes 
 
-3. JVM ( java Virtuel Machine) 
+3. JVM ( java Virtual Machine) 
+
+C'est le cœur de Java
+* Interprète le bytecode(.class)
+* Exécute le programme sur le système  d'exploitation
+* C'est grâce à la JVM que Java fonctionne partout 
+Chaque system possède sa propre JVM 
+! La JVM est la machine virtuelle qui rend Java multiplateforme
+
+Flux d'exécution :
+
+- Code java(.java) -> Compilateur (javac) -> Bytecode(.class) -> JVM -> Programme en cours d'exécution
+
 
