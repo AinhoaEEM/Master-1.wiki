@@ -93,7 +93,7 @@ Grâce au Hachage, il y a un indice sur la localisation de l'association recherc
       `}`
 
        /*Table ouverte*/
-     V securedInt (K k, V v) {
+     V securedPut (K k, V v) {
 
        //essayer avec put ( try/catch)
        // en cas d'exception TableFullException
