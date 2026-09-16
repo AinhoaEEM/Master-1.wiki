@@ -18,6 +18,7 @@ pas de remove, ni d'ajout car c'est un tableau fixe
 Fonction qui va être appeler par la machine virtuelle pour initialiser les propriété de l'objet de façon à ce qu'ils commencent leur vie en étant valide
 
 Ex: 
+
 `class Array implements Tableau {`
 
   `Object []tab;`
