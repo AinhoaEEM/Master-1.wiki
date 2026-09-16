@@ -25,3 +25,5 @@ Les ensembles Suivants2(X)
 
 * Si S->…-> _a_ X w _B_ avec w composé de deux symboles terminaux => alors on met_ w_ dans Suivants2(X)
 
+
+
