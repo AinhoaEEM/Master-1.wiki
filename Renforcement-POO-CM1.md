@@ -5,43 +5,45 @@ On ne change pas la taille d'un tableau
 Dessiner quand on pense aux algorithmes
 
 
-NOTION DE TABLEAU 
+### NOTION DE TABLEAU 
 
 Le premier indice d'un tableau c'est 0 parce que en C l'indice d'1 tableau représente un décalage par rapport un  début de mémoire 
 
-Interface d'un tableau 👍 - get, set, size
+Interface d'un tableau : 
+
+ - get, set, size
 
 pas de remove, ni d'ajout car c'est un tableau fixe 
  
 Fonction qui va être appeler par la machine virtuelle pour initialiser les propriété de l'objet de façon à ce qu'ils commencent leur vie en étant valide
 
 Ex: 
-class Array implements Tableau {
+`class Array implements Tableau {`
 
-  Object []tab;
+  `Object []tab;`
 
-  public Array ( int size ){
+  `public Array ( int size ){`
 
-     this.tab = new Object(size);
+     `this.tab = new Object(size);`
 
-  }
+  `}`
 
-  int size(){
+  `int size(){`
 
-     return tab.length();
+     `return tab.length();`
 
-  }
+  `}`
 
-  void set(int idx, Object e){
+  `void set(int idx, Object e){`
 
-     this.lab[idx] = e;
+     `this.lab[idx] = e;`
 
-  }
+  `}`
 
-Object get (int idx){
+`Object get (int idx){`
 
-    return this.tab[idx];
-}
+    `return this.tab[idx];`
+`}`
 
 
 TEST 
@@ -50,16 +52,19 @@ class ArrayTest{
  
 @Test
 
-void test1 (){
-  Array <String> ts = new Array(0/);
-  assertTrue(ts.size()==000/);
-}
+`void test1 (){`
 
-void test2(){
-  Array <String> ts = new ....[1];
-  ts.set(0/)=="Hello");
+  `Array <String> ts = new Array(0/);`
+  `assertTrue(ts.size()==000/);`
+`}`
 
-}
+`void test2(){`
+
+  `Array <String> ts = new ....[1];`
+
+  `ts.set(0/)=="Hello");`
+
+`}`
 
 }
  
