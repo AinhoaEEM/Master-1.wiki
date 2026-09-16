@@ -75,4 +75,45 @@ Grâce au Hachage, il y a un indice sur la localisation de l'association recherc
        `assocs[free] = new Assoc<K,V<(k,v);`
        `return v;`
     `}`
+
+    ` V remove (K k){`
+       `pos = k.hashCode() %this.capacity();`
+       `int start = pos; `
+       `do {`
+           `Assoc<K,V> a = assocs[start];`
+            `if( a!= null ){`
+               `if ( a.getKey().equals(k)){ `
+                   `assocs[start] = null;`
+                   `return  a.getValue(k);`
+                `}`
+             `}`
+              `start = (start+1) % this.capacity();`
+        `} while( start != pos);`
+        `return null;`
+      `}`
+
+       /*Table ouverte*/
+     V securedInt (K k, V v) {
+
+       //essayer avec put ( try/catch)
+       // en cas d'exception TableFullException
+       // augmenter la capacité
+       // 1/ mettre de coté l'ancien tableau assocs
+       // dans une variable locale
+       // remplacer  this.assoc par 1 mouveau tableau de capacité supérieur
+       // 2/ parcourir l'ancien tableau et utiliser put pour replacer les couples dans la table 
+
+
+
+Pour les examens TP et CC :
+* Meilleurs entrainement , refaire les tp 
+* Bien comprendre, bien assimiler
+* Comprendre les tp 
+* Regarder les annales
+*
+* Certainement une structure à programmer avec des test données ou pas ( Les test t'aident à comprendre comment on doit faire la structure de ce qu'on nous demande)*Ne pas modifier les tests
+       
+
+
+
       
