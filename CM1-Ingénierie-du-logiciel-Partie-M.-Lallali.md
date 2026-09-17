@@ -90,3 +90,39 @@ Les principes généraux des tests  :
  JUnit permet d'exécuter et faire l'oracle 
 
 
+### Classification selom les modalités du test  :  
+
+* Test statique  :  sans exécuter le programme sur les données réelles
+* Test dynamique :  exécuter le programme( ou un composant) 
+
+### Classification selon l 'automatisation du test 
+
+* Test manuel  :  effectue les opérations suivantes  
+>  entrer les données de test par ex via interface 
+> lancer les tests
+> Observer le résultats et les comparer avec les résultats attendus
+* Test automatique  :  Utilisation d'un support d'outils qui déchargent le testeur
+> lancement des tests
+> de l'enregistrement des résultats
+> parfois de la génération de l'oracle
+> du test unitaire pour Java( ex. JUnit)
+> de la génération automatique de cas de test
+
+### Classification selon le niveau de détails
+
+
+* Test unitaire :  vérifié le fonctionnement de chaque composant en isolation du reste du système
+
+* Test d' intégration  :  vérifié le comportement global du système, une fois intégré
+
+
+### Classification selon les niveaux d'accessibilité 
+
+* Test de boite blanche est fonde sur l'analayse de la structure interne d' un composant 
+$ Test de boite noire ne se base sur aucune analyse de la structure interne du composant ou système
+* Test de boite grise consiste à tester un système avec une connaissance limitée de sa structure interne
+
+
+Green Testing
+
+ le Green Software  : Un logiciel éco-conçu désigne tout logiciel pensé, développé et exécuté en minimisant son empreinte carbon et son impact environnemental global.
