@@ -42,4 +42,8 @@ Différence entre Use Case / User stories
 
 La use case répond à la question qui veut quoi et pourquoi ?
 
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/ec88854e-d0ba-4d3a-b1b2-cb43605b8c6f" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/ec88854e-d0ba-4d3a-b1b2-cb43605b8c6f" />
+
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/3359a5b2-1826-4be1-8d59-ee3f24e2f3db" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/c4d91f8f-f6f7-4814-82b7-218a63baa13f" />
