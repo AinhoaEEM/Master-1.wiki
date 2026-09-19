@@ -47,3 +47,9 @@ La use case répond à la question qui veut quoi et pourquoi ?
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/3359a5b2-1826-4be1-8d59-ee3f24e2f3db" />
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/c4d91f8f-f6f7-4814-82b7-218a63baa13f" />
+
+Diagrammes de séquence d'analyse 
+
+Séquence temporelle d'interactions entre : 
+
+- les acteurs et l'application 
