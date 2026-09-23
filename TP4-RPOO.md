@@ -51,6 +51,11 @@
 	`public OpenedHashDict() {`
 		`this(DEFAULT_CAPACITY);`
 	`}`
+         
+        /*
+        * Méthode permettant de parcourir le tableau de hashage pour vérifier si le couple de clé k existe
+        * Si il n'existe pas on retourne null, sinon on retourne le couple 
+        */
 
 	`protected Couple<K, V> coupleFromKey(Object k) {`
 		`int position = k.hashCode() % DEFAULT_CAPACITY;`
