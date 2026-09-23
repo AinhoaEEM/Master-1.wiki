@@ -58,9 +58,9 @@
         */
 
 	`protected Couple<K, V> coupleFromKey(Object k) {`
-		`int position = k.hashCode() % DEFAULT_CAPACITY;`
-		`List <Couple<K,V>> l = table[position];`
-		`if(l!= null) {`
+		`int position = k.hashCode() % DEFAULT_CAPACITY;` // Calcul de la position de la clé k
+		`List <Couple<K,V>> l = table[position];` // on initialise la liste l à la position "position"
+		`if(l!= null) {` // Si la case d'indice position est null,return null, sinon je recherche le couple <K,V> de clé k
 			`Iterator<Couple<K,V>> itor = l.iterator();`
 			`while ( itor.hasNext()) {`
 				`Couple<K,V> a = itor.next();`
@@ -70,8 +70,12 @@
 		`return null;`
 	`}`
 
+
+         /*
+         * Méthode put permettant l'ajout d'une valeur v à une clé k si la clé k n'a pas de valeur, sinon elle 
+         * remplace l'ancienne valeur v par la nouvelle valeur v en paramètre 
 	`public V put(K k, V v) {`
-		`Couple<K,V> a = coupleFromKey(k);`
+		`Couple<K,V> a = coupleFromKey(k);` // recherche du couple garce à k, si présente on retourne le couple <K,V> sibon on retourne null
 		`if(a!=null) { `
 			`V old=(V) a.setValue(v);`
 			`return old;`
