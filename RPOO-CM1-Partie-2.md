@@ -96,6 +96,16 @@ public Chainesimple<E> supprimeElementSuivant(){
 }
 
 
+public ChaineSimple<E> inverse () {
+        
+       ChaineSimple <E> res = null;
+      for( ChaineSimple <E> c = this; c!= null; c = c.suivant){
+           res = new ChaineSimple<> (c.valeur,res);
+      }
+      return res;
+}
+       
+
        
         
 
