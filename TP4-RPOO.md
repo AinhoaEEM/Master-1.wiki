@@ -3,7 +3,9 @@
 `import AssocTable.Assoc;`
 
 `public class OpenedHashDict<K, V> implements Map<K, V> {`
+
 	`protected LinkedList<Couple<K, V>>[] table;`
+
 	`protected final static int DEFAULT_CAPACITY = 100;`
 
 	`@SuppressWarnings("hiding")`
