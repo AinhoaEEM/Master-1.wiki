@@ -1,7 +1,9 @@
 ## 1. Package et imports
 
 `package monprojet;`
+
 `import java_cup.runtime.*;`
+
 `import java.util.*;`
 
 
@@ -36,10 +38,15 @@ scan with {: return lexer.next_token(); :}       Indique comment obtenir le proc
   `public void syntax_error(Symbol s) {`
 
     `System.err.println("Erreur ligne " + (s.left+1));`
+
   `}`
+
 `:};`
+
 `action code {:`
+
   `HashMap<String,Integer> vars = new HashMap<>();`
+
 `:};`
 
 
@@ -119,9 +126,13 @@ Construire un AST au lieu d'évaluer :
 Contrôle sémantique dans une action :
 
 `expr ::= ID:i {:`
+
    `if (!vars.containsKey(i))`
+
       `parser.report_error("Variable inconnue: " + i, null);`
+
    `RESULT = vars.get(i);`
+
 `:};`
 
 ## 7. Gestion des erreurs
@@ -129,6 +140,7 @@ Contrôle sémantique dans une action :
 Le terminal spécial error permet la reprise sur erreur :
 
 `stmt ::= expr SEMI`
+
        `| error SEMI {: System.err.println("Instruction invalide"); :};`
 
 Méthodes à redéfinir dans parser code :
@@ -162,44 +174,66 @@ Méthodes à redéfinir dans parser code :
 ## 10. Utilisation avec JFlex
 
 Dans le fichier .flex :
+
 `%cup`
+
 `%line`
+
 `%column`
+
 `%%`
+
 `[0-9]+  { return new Symbol(sym.NUM, yyline, yycolumn,`
+
                             `Integer.parseInt(yytext())); }`
+
 `"+"     { return new Symbol(sym.PLUS, yyline, yycolumn); }`
+
 `<<EOF>> { return new Symbol(sym.EOF); }`
 
 Dans le main :
 
 `Lexer l = new Lexer(new FileReader("input.txt"));`
+
 `Parser p = new Parser(l);`
+
 `Object r = p.parse();        // ou p.debug_parse() pour tracer`
 
 ## 11. Exemple complet (calculatrice)
 
 `import java_cup.runtime.*;`
 
+
 `terminal PLUS, FOIS, LPAREN, RPAREN;`
+
 `terminal Integer NUM;`
+
 `non terminal Integer expr;`
 
 `precedence left PLUS;`
+
 `precedence left FOIS;`
 
 `start with expr;`
 
 `expr ::= expr:a PLUS expr:b   {: RESULT = a + b; :}`
+
        `| expr:a FOIS expr:b   {: RESULT = a * b; :}`
+
        `| LPAREN expr:e RPAREN {: RESULT = e; :}`
+
        `| NUM:n                {: RESULT = n; :}`
+
        `;`
 
 ## 12. Cas d'usage typiques
 
 Évaluateur / calculatrice : les actions calculent directement.
+
 Compilateur / interpréteur : construction d'un AST, puis analyse sémantique.
+
 Analyse de fichiers de configuration ou de données (JSON, CSV, DSL maison).
+
 Vérification de syntaxe : pas de RESULT, on accepte ou on rejette.
+
 Traduction source à source : RESULT est une String concaténée.
