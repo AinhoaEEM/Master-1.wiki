@@ -39,11 +39,11 @@ Attention : double inteprétation d'un objet de type ChaineSimple!
 
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/b9db42c1-aecf-4804-b002-349d42ab3aec" />
 
-`public String toString(){`
+``public String toString(){``
 
- `string retour = " ( "+ this.valeur;`
+ ``string retour = " ( "+ this.valeur;``
 
- `for(ChaineSimple<E> c = this.suivantt; c!=null; c=  c.suivant){`
+ ``for(ChaineSimple<E> c = this.suivantt; c!=null; c=  c.suivant){``
 
      `retour += ", "+ c.valeur;`
 
