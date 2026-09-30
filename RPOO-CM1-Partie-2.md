@@ -43,7 +43,7 @@ Attention : double inteprétation d'un objet de type ChaineSimple!
 
  ``string retour = " ( "+ this.valeur;``
 
- ``for(ChaineSimple<E> c = this.suivantt; c!=null; c=  c.suivant){``
+ ``for(ChaineSimple<E> c = this.suivant; c!=null; c=  c.suivant){``
 
      `retour += ", "+ c.valeur;`
 
