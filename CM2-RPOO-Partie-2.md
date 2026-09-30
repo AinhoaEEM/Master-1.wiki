@@ -2,8 +2,11 @@
 ***
 
 class ChaineSimple<E> {
+
     ....
+
     ....
+
     ....
 
     public void maj(Function <E,E> f){
@@ -12,7 +15,9 @@ class ChaineSimple<E> {
             }
    }
 
-public void maj ( Function<E,E> f){
+     public void maj ( Function<E,E> f){
+          
+
 
         this.valeur = f.apply (this.valeur)
         if(this.suivant != null) this.suivant.apply(f)
