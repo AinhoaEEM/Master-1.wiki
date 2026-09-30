@@ -15,13 +15,13 @@ class ChaineSimple<E> {
             }
    }
 
+
      public void maj ( Function<E,E> f){
           
-
-
         this.valeur = f.apply (this.valeur)
         if(this.suivant != null) this.suivant.apply(f)
 }
+
 
 
 public <T>ChaineSimple<T> map (Function <E,T>f) {
@@ -33,6 +33,7 @@ public <T>ChaineSimple<T> map (Function <E,T>f) {
               fin = fin.insertElementSuivant(f.apply(c.valeur))
          return res;
 }
+
 
 
 public <T> ChaineSimple<T> map(Function<E,T>){
@@ -60,6 +61,7 @@ Rien d'un seul constructeur comparé à la chaine simple qui en a deux.
 
 <img width="400" height="300" alt="WhatsApp Image 2026-09-30 at 14 57 13" src="https://github.com/user-attachments/assets/c01718db-9842-4a9a-85d0-b6a5682444b0" />
 
+
 public ChaineDouble<E> insereElementSuivant(E valeur ){
 
        ChaineDouble<E> res = new ChaineDouble<>(valeur);
@@ -73,6 +75,7 @@ public ChaineDouble<E> insereElementSuivant(E valeur ){
 }
 
 
+
 public ChaineDouble<E> insereElementPrecedent(E valeur){
 
        ChaineDouble <E> res = new ChaineDouble<>(valeur);
@@ -84,6 +87,7 @@ public ChaineDouble<E> insereElementPrecedent(E valeur){
          this.suivant = this;
         return  res;
 }
+
 
 public ChaineDouble<E> supprimeElementSuivant() {
 
@@ -105,6 +109,7 @@ public ChaineDouble<E> supprimeElementSuivant() {
       res.precedent = res.suivant = null;
       
 }   
+
 
     public String toString() {
 
