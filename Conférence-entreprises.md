@@ -41,3 +41,24 @@ de 70% des fonctionnalités, 45% ne sont pas utilisées
 
 
 
+Lancement d'un projet : 
+
+Réunion interne prestataire 
+- identification de l'équipe 
+- Plan assurance qualité
+
+Prestataire + client 
+- Réunion de lancement 
+- Présentation des interlocuteurs
+- Revue des objectifs
+- Revue de l'organisation et des responsabilités
+- Planning, charge
+- Risques/ Plan d'actions
+- Planification des instances de pilotage
+> Comité de pilotage / projet
+
+
+POC : Petites instance pour vérifier le fonctionnement 
+
+MVP : Minimal Viable Product
+
