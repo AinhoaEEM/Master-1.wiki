@@ -18,3 +18,12 @@ Commnt faire l' entretien  ?
 * Pourquoi je suis là ? 
 * Parcours- Qui je suis
 * Questions  ? 
+
+
+Faire une chronique des sciences sur un sujet informatique 
+
+Vulgarisation scientifique ( activité ou historique)
+
+Texte à imprimer à anoter
+/ une pause
+// quand tu veut un véritable arrêt
