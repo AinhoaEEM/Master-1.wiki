@@ -12,3 +12,9 @@ Actions - action
 Résultats mesurées - Result 
 
 
+
+Commnt faire l' entretien  ?  
+* Présenter
+* Pourquoi je suis là ? 
+* Parcours- Qui je suis
+* Questions  ? 
