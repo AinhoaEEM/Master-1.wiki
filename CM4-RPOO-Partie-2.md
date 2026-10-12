@@ -106,6 +106,7 @@ public boolean contient ( E v ) {
 }
  
 public boolean ajoute ( E v ){
+
       int comp = this.valeur.compareto(v);
       if ( comp ==0) return false;
       if(comp<0 )
