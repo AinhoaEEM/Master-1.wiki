@@ -58,7 +58,7 @@ La relecture est nécessaire
 
 
 
-###  SFD, SDT, PT
+*   SFD, SDT, PT
 
 Tester cucumber
 
