@@ -61,3 +61,6 @@ La relecture est nécessaire
 ###  SFD, SDT, PT
 
 Tester cucumber
+
+Integration continue devops 
+
