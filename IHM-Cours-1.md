@@ -23,5 +23,6 @@
 > L'utilisateur peut également taper le nom de la série ou un mou clé pour la retrouver
 
 
+Cours 2: 
+Recherche de la plateforme que je peux utiliser pour faire mon application, des langages utilisés , des options de stockage des videos( 2 ou 3) avec Storage
 
-Originalité de l'application de streaming : 
