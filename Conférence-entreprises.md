@@ -105,9 +105,50 @@ Les bénéfices :
 réduction des gaz à effet de serre, réduction des déchets électroniques
 
 Législatif => Respect des lois en vigueur, anticiper les lois à venir
-$
+
 
 
 Comment on s'y prend ? :  
 La fresque du numérique : pour se former dessus
+
+
+
+# Conférence 3  :  Sopra steria
+
+###  Acculturation DevOps
+
+Sopra Stéria  :
+> entreprise Française avec 51000 collaborateurs
+>  secteurs :  public, télécom, énergie, services financiers
+
+
+DevOps 
+
+* Dev  :  code, livre et teste  ; Ops : installe et exploite  ; 
+* crainte des dev(livrer du nouveau, vite)  :  qu'on bloque tout et la crainte des ops(stabilité) est que le changement casse tout
+* une équipe unique DevOps
+
+
+ Pourquoi on code  ?  ( la notion de valeur)
+
+Le produit doit  être utile pour les utilisateurs et il faut qu'on soit prêt à dépenser de l'argent pour le produit qui est intéressant pour les utilisateurs
+
+Tout le monde contribue à la valeur 
+Business :  Identifie le besoin et ce qui compte le plus
+Dev  :  contruction des fonctionnalités
+Test  :  vérifié que ça fonctionne comme attendu 
+Ops :  Garde le servie disponible et performant 
+Support  :  Aide les clients à en tirer parti
+
+
+Automation :  stopper les taches manueles répétitives et sans valeur
+Manuel :  risque d'erreur 
+DEv :  CI
+Installateur  :  CD 
+
+
+lean :  travailler sur les flux de valeur( sur tout ce qui est lent, faire des petites livraisons le plus souvent possible)
+
+
+
 
